@@ -1,0 +1,359 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Open Sans', sans-serif;
+}
+
+h1,
+h2,
+h3 {
+    font-family: "Arvo", "serif";
+}
+
+.item {
+    padding: 20px 50px;
+}
+
+.container {
+    display: grid;
+    grid-template-areas:
+        "chone chone chtwo chtwo"
+        "chthree chfour chfour chfive"
+        "chsix chseven chseven chfive"
+        "cheight chnine chten chten"
+    ;
+}
+
+/* ======= Start of child-one ======== */
+
+.child-one {
+    grid-area: chone;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.child-one .text p {
+    color: #9FA3A7;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.child-one .text h3 {
+    font-size: 22px;
+    font-weight: 400;
+}
+
+.child-one .text span {
+    color: #9FA3A7;
+}
+
+.child-one .image {
+    width: 35%;
+}
+
+.child-one .image img {
+    width: 100%;
+}
+
+/* ======= Start of child-two ======== */
+
+.child-two {
+    grid-area: chtwo;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background-color: #F7F8F9;
+}
+
+.child-two a {
+    color: #4FB9C2;
+}
+
+
+.child-two p {
+    color: #9FA3A7;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+
+.child-two h1 {
+    font-size: 48px;
+    font-weight: 400;
+}
+
+/* ======= Start of child-three ======== */
+
+.container .child-three {
+    grid-area: chthree;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: #F05638;
+}
+
+.container .child-three h3 {
+    font-size: 22px;
+    color: #fff;
+}
+
+.container .child-three a {
+    color: #FFC80A;
+    font-size: 12px;
+    font-family: 'montserrat', 'sans-serif';
+    text-decoration: none;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.container .child-three image {
+    width: 300px;
+}
+
+.container .child-three .image img {
+    width: 100%;
+}
+
+/* ======= Start of child-four ======== */
+
+.container .child-four {
+    grid-area: chfour;
+    display: flex;
+}
+
+.container .child-four h3 {
+    font-size: 24px;
+    font-weight: 400;
+}
+
+.container .child-four .image {
+    width: 400px;
+}
+
+.container .child-four .image img {
+    width: 100%;
+    transform: translateX(-200px);
+}
+
+.container .child-four .right p {
+    color: #9fa3a7;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 2rem;
+}
+
+.container .child-four .right a {
+    color: rgba(39, 185, 194);
+    font-size: 14px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+/* ======= Start of child-five ======== */
+
+.container .child-five {
+    grid-area: chfive;
+    background-color: #8f76bc;
+    text-align: center;
+    color: #fff;
+}
+
+.container .child-five .image {
+    width: 240px;
+    margin-top: 10px;
+}
+
+.container .child-five .image img {
+    width: 100%;
+}
+
+.container .child-five .icon i {
+    color: #ffc80a;
+
+}
+
+.container .child-five .icon {
+    border-radius: 60px;
+    background-color: #ffffff14;
+    padding: 5px 10px;
+}
+
+.container .child-five .circle {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #8166b0;
+    padding: 20px;
+    border-radius: 50%;
+}
+
+.container .child-five .text p {
+    font-size: 18px;
+    line-height: 2rem;
+    font-family: "open sans", "sans-serif";
+}
+
+
+.container .child-five .text a {
+    background-color: #ffc80a;
+    color: #000;
+    font-family: "open sans", "sans-serif";
+    font-size: 12px;
+    padding: 14px 28px;
+    border-radius: 20px;
+    letter-spacing: 2px;
+    font-weight: 600;
+
+
+}
+
+/* ======= Start of child-six ======== */
+
+.child-six {
+    grid-area: chsix;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #F7F8F9;
+}
+
+.child-six .image {
+    width: 200px;
+}
+
+
+.child-six .image img {
+    width: 100%;
+}
+
+.child-six .text {
+    text-align: center;
+}
+
+.child-six .text h3 {
+    font-size: 28px;
+    font-weight: 400;
+
+}
+
+.child-six .text a {
+    color: #27b9c2;
+    letter-spacing: 2px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* ======= Start of child-seven ======== */
+
+.child-seven {
+    grid-area: chseven;
+    background-color: #93B6B7;
+    position: relative;
+    text-align: center;
+}
+
+.child-seven .image {
+    position: relative;
+    left: -10%;
+    top: 25px;
+}
+
+
+.child-seven img {
+    width: 100%;
+}
+
+.child-seven p {
+    background-color: #F05638;
+    padding: 6px 10px;
+    letter-spacing: 2px;
+    font-weight: 600;
+    border-radius: 5px;
+    position: absolute;
+    top: 20px;
+    left: 30px;
+}
+
+.child-seven h3 {
+    color: #fff;
+    font-weight: 800;
+    margin-top: 50px;
+    font-size: 28px;
+}
+
+/* ======= Start of child-eight ======== */
+
+.child-eight {
+    grid-area: cheight;
+    background-color: #38D5F4;
+}
+
+.child-eight .inner {
+    width: 250px;
+    height: 250px;
+    background-color: #35CFED;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.child-eight h3 {
+    color: #fff;
+    text-align: center;
+}
+
+/* ======= Start of child-nine ======== */
+
+.child-nine {
+    grid-area: chnine;
+    display: flex;
+    flex-direction: column;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+
+.child-nine p {
+    background-color: #7bc424;
+    color: #fff;
+    font-size: 10px;
+    padding: 5px 10px;
+    border-radius: 5px;
+    letter-spacing: 2px;
+
+}
+
+.child-nine h3 {
+    font-weight: 400;
+}
+
+/* ======= Start of child-ten ======== */
+
+.child-ten {
+    grid-area: chten;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    color: #fff;
+    background-color: #2C2C2C;
+
+}
+
+.child-ten .image {
+    width: 270px;
+}
+
+.child-ten .image img {
+    width: 100%;
+}
